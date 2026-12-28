@@ -5,28 +5,33 @@ on:
     - cron: '0 12 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: ingest-${{ github.ref }}
+
 jobs:
   ingest:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: hondoentertainment/central-command
-          path: central-command
-          ref: master
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node scripts/ingest-phase1.mjs
+      - run: node scripts/ingest.mjs
         env:
-          CENTRAL_COMMAND_PATH: central-command
-      - name: Commit context if changed
+          GITHUB_TOKEN: ${{ github.token }}
+          # Optional. Each feature stays off until its secret is set.
+          LIFEOS_API_URL: ${{ secrets.LIFEOS_API_URL }}
+          LIFEOS_API_TOKEN: ${{ secrets.LIFEOS_API_TOKEN }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      - name: Commit the new data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data/portfolio-context.json
-          git diff --staged --quiet || git commit -m "chore: refresh portfolio context"
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: refresh portfolio context"
+          git pull --rebase
           git push
