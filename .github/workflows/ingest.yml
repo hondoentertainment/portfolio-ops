@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '0 12 * * *'
   workflow_dispatch:
+  # Refresh at once when the way data is collected changes.
+  push:
+    branches: [main]
+    paths: ['lib/**', 'scripts/**']
 
 concurrency:
   group: ingest-${{ github.ref }}
