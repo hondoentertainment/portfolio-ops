@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['public/data/**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npx playwright install chromium --with-deps
+      - run: npm run test:e2e
+      - name: Try the live sources without saving
+        run: npm run ingest:dry
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

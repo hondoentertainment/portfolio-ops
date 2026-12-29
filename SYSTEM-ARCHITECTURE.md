@@ -1,51 +1,38 @@
-# Portfolio System Architecture
+# How Portfolio Ops works
 
-Central reference for systems, operational fronts, and reports feeding the **Central Agent**.
+```
+GitHub API ─┐
+live sites ─┼─> scripts/ingest.mjs ─> public/data/portfolio-context.json ─> dashboard
+LifeOS (opt)┘            │                                               └> Central Command
+                         └─> Slack brief (optional)
+```
 
-## Tier 0 — Orchestration
+| File | Role |
+|---|---|
+| `lib/github.mjs` | Lists public repos, workflow runs and open pull requests |
+| `lib/checks.mjs` | Reduces runs and site answers to one status each |
+| `lib/events.mjs` | Builds the ranked items, dates them, and compares with the last run |
+| `lib/ingest.mjs` | Joins the sources and handles partial failures |
+| `lib/lifeos.mjs`, `lib/notify.mjs` | Optional LifeOS count and Slack brief |
+| `public/view.js` | Dashboard logic that can be tested without a browser |
+| `public/app.js` | Draws the dashboard |
 
-| System | Role |
-|--------|------|
-| **Central Agent** | Cross-domain triage, briefing, routing |
-| **Central Command** | Ops hub: deploys, CI, runbook, tool registry |
-| **SiskelBot** | AI execution: tools, RAG, workflows |
-| **GitHub Digest Agent** | Org telemetry: CI, security, PRs |
-| **LifeOS** | Daily Pulse, reviews, open items |
+## When something fails
 
-## Operational Fronts
+- **The repo list cannot be read:** the run stops and the last good file stays in place. After 36 hours the dashboard says the data may be out of date.
+- **One repo's checks or the pull request search cannot be read:** the rest is saved, and earlier items from that source are kept as not rechecked.
+- **Slack cannot be reached:** the data is saved and the run logs a warning.
 
-| Front | Goal |
-|-------|------|
-| A — Deploy & Release | Production URLs reachable |
-| B — CI Health | Fix workflows, security, budget blocks |
-| C — Build & Ship | Idea → repo → Vercel → registry |
-| D — AI Operations | Agent routing and audit |
-| E — Life Execution | Daily pulse and reviews |
-| F — Business & Revenue | CrowdPass, pulse, pilots |
-| G — Comms | Slack/email triage |
-| H — Creative | Content production |
+## Data format (version 2)
 
-## Unified Reports (Central Agent)
+`summary` holds counts, `events` the ranked items, `repos` one status per repo, `morningBrief` the top five items and the changes since the last run, and `history` one point per day for 90 days. An event id is `<check>:<repo>`, which is how the same problem is recognised from day to day.
 
-- **Morning Unified Brief** — top actions across domains (daily AM)
-- **Evening Close-Out** — done vs carrying over (daily PM)
-- **Weekly Portfolio Status** — health per domain
-- **Action Queue Export** — prioritized events (continuous)
+## Status of the original plan
 
-## Phase Roadmap
-
-| Phase | Deliverable |
-|-------|-------------|
-| 1 | Digest + CI snapshot + deploy registry → `portfolio-context.json` |
-| 2 | LifeOS reports merge |
-| 3 | Normalized event bus |
-| 4 | Task routing to SiskelBot / Cursor |
-| 5 | Closed-loop verification |
-
-## Source Files
-
-- `Central Command/data/ci-status.json`
-- `Central Command/data/projects.js`
-- `Central Command/data/ci-tracked-repos.json`
-
-Run `npm run ingest` in this repo to materialize current context.
+| Phase | State |
+|---|---|
+| 1. CI and deploy status | Done, now read live. It used to read a snapshot in Central Command that was last updated on June 29, 2026 |
+| 2. LifeOS | Built. Off until `LIFEOS_API_URL` is set |
+| 3. Slack brief | Built. Off until `SLACK_WEBHOOK_URL` is set |
+| 4. Task routing | "Draft issue" opens a filled-in GitHub issue. Nothing is sent to an agent automatically |
+| 5. Closed-loop verification | Done. The next run confirms a fix |

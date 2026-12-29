@@ -1,11 +1,21 @@
 {
   "name": "portfolio-ops",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "ingest": "node scripts/ingest-phase1.mjs",
-    "dev": "npx serve public -p 5190",
-    "start": "npm run ingest && npm run dev"
+    "ingest": "node scripts/ingest.mjs",
+    "ingest:dry": "node scripts/ingest.mjs --dry-run",
+    "dev": "serve public -l 5190",
+    "start": "npm run ingest && npm run dev",
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "serve": "^14.2.6"
   }
 }
