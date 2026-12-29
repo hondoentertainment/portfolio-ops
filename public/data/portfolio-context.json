@@ -1,1061 +1,1624 @@
 {
-  "version": 1,
-  "phase": 1,
-  "generatedAt": "2026-12-29T12:10:49.790Z",
+  "version": 2,
+  "owner": "hondoentertainment",
+  "generatedAt": "2026-12-29T18:52:20.628Z",
   "sources": {
-    "ciStatus": "local",
-    "deployRegistry": "https://raw.githubusercontent.com/hondoentertainment/central-command/master/data/projects.js",
-    "lifeos": null
+    "github": "live",
+    "pulls": "live",
+    "ciUnavailable": 0,
+    "lifeos": "not connected"
   },
   "summary": {
-    "ciIssueCount": 4,
-    "deployProjectCount": 22,
-    "openEvents": 71
+    "repoCount": 66,
+    "ciIssueCount": 6,
+    "ciPassing": 43,
+    "deployProjectCount": 52,
+    "sitesUp": 52,
+    "openPulls": 64,
+    "openEvents": 23,
+    "critical": 0,
+    "high": 6
   },
   "morningBrief": {
-    "generatedAt": "2026-12-29T12:10:49.790Z",
-    "sections": {
-      "engineering": [
-        "2026GoalTracker: completed",
-        "ai-life: completed",
-        "AIKnowledgeBase: completed",
-        "autoresearch: unknown",
-        "balanced-life-os: completed"
-      ],
-      "life": [
-        "LifeOS API not configured — set LIFEOS_API_URL for Phase 2"
-      ],
-      "business": [
-        "CrowdPass / pulse KPIs — Phase 2 instrumentation pending"
-      ]
-    },
     "topActions": [
       {
-        "title": "2026GoalTracker: completed",
-        "severity": "medium",
-        "domain": "ci-health"
+        "id": "ci:budget-grocery-list",
+        "title": "budget-grocery-list: checks are failing",
+        "severity": "high",
+        "domain": "ci-health",
+        "link": "https://github.com/hondoentertainment/budget-grocery-list/actions/runs/39980148158"
       },
       {
-        "title": "ai-life: completed",
-        "severity": "medium",
-        "domain": "ci-health"
+        "id": "ci:ethanol-free-gas",
+        "title": "ethanol-free-gas: checks are failing",
+        "severity": "high",
+        "domain": "ci-health",
+        "link": "https://github.com/hondoentertainment/ethanol-free-gas/actions/runs/52328751806"
       },
       {
-        "title": "AIKnowledgeBase: completed",
-        "severity": "medium",
-        "domain": "ci-health"
+        "id": "ci:SchaferFamilyCookbook",
+        "title": "SchaferFamilyCookbook: checks are failing",
+        "severity": "high",
+        "domain": "ci-health",
+        "link": "https://github.com/hondoentertainment/SchaferFamilyCookbook/actions/runs/52291216454"
       },
       {
-        "title": "autoresearch: unknown",
-        "severity": "medium",
-        "domain": "ci-health"
+        "id": "ci:seinfeld-trivia",
+        "title": "seinfeld-trivia: checks are failing",
+        "severity": "high",
+        "domain": "ci-health",
+        "link": "https://github.com/hondoentertainment/seinfeld-trivia/actions/runs/52505777811"
       },
       {
-        "title": "balanced-life-os: completed",
-        "severity": "medium",
-        "domain": "ci-health"
+        "id": "ci:StepSprint",
+        "title": "StepSprint: checks are failing",
+        "severity": "high",
+        "domain": "ci-health",
+        "link": "https://github.com/hondoentertainment/StepSprint/actions/runs/25356420112"
       }
-    ]
+    ],
+    "added": [],
+    "resolved": [],
+    "lifeOpenItems": null
   },
   "events": [
     {
-      "id": "evt_ci_2026GoalTracker",
-      "source": "central-command",
+      "id": "ci:budget-grocery-list",
       "domain": "ci-health",
-      "severity": "medium",
-      "title": "2026GoalTracker: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/2026GoalTracker"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/2026GoalTracker/actions/runs/25895078770"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_ai-life",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "ai-life: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/ai-life"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/ai-life/actions/runs/23947789534"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_AIKnowledgeBase",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "AIKnowledgeBase: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/AIKnowledgeBase"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/AIKnowledgeBase/actions/runs/28399031608"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_autoresearch",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "autoresearch: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/autoresearch"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_balanced-life-os",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "balanced-life-os: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/balanced-life-os"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/balanced-life-os/actions/runs/25895079402"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_budget-grocery-list",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "budget-grocery-list: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/budget-grocery-list"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/budget-grocery-list/actions/runs/25895078703"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_canadian-ice-breaker",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "canadian-ice-breaker: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/canadian-ice-breaker"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_canadian-tuxedo-party",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "canadian-tuxedo-party: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/canadian-tuxedo-party"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_central-command",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "central-command: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/central-command"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/central-command/actions/runs/27593487512"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_Chromacloset",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "Chromacloset: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/Chromacloset"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/Chromacloset/actions/runs/24893815366"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_church-merge-",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "church-merge-: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/church-merge-"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_ComedyCountry",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "ComedyCountry: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/ComedyCountry"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/ComedyCountry/actions/runs/26477943782"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_competition",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "competition: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/competition"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_cowboy-disco-party",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "cowboy-disco-party: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/cowboy-disco-party"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_creative-hub",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "creative-hub: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/creative-hub"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/creative-hub/actions/runs/26456638632"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_CrowdPass",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "CrowdPass: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/CrowdPass"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/CrowdPass/actions/runs/27856601805"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_daily-ten",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "daily-ten: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/daily-ten"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/daily-ten/actions/runs/27709043007"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_day2-big-dance",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "day2-big-dance: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/day2-big-dance"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/day2-big-dance/actions/runs/27525970792"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_deep-seats",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "deep-seats: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/deep-seats"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_deep-seats1",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "deep-seats1: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/deep-seats1"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_ethanol-free-gas",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "ethanol-free-gas: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/ethanol-free-gas"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/ethanol-free-gas/actions/runs/28398574270"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_fargo-flooring-2",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "fargo-flooring-2: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/fargo-flooring-2"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/fargo-flooring-2/actions/runs/27729280802"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_fuzzy-octo-broccoli",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "fuzzy-octo-broccoli: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/fuzzy-octo-broccoli"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_giant-schrodinger",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "giant-schrodinger: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/giant-schrodinger"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/giant-schrodinger/actions/runs/28306027383"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_github-digest-agent-v2",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "github-digest-agent-v2: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/github-digest-agent-v2"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/github-digest-agent-v2/actions/runs/28381873023"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_GolfChallenge",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "GolfChallenge: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/GolfChallenge"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/GolfChallenge/actions/runs/27478081067"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_high-school-sports-master-db",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "high-school-sports-master-db: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/high-school-sports-master-db"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/high-school-sports-master-db/actions/runs/23242343549"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_hockey26",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "hockey26: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/hockey26"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/hockey26/actions/runs/28399191123"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_HockeyPlayoffs26",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "HockeyPlayoffs26: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/HockeyPlayoffs26"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_hondoentertainment",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "hondoentertainment: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/hondoentertainment"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/hondoentertainment/actions/runs/25951811741"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_hoops-intel",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "hoops-intel: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/hoops-intel"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/hoops-intel/actions/runs/28401187240"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_i-am-drunk",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "i-am-drunk: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/i-am-drunk"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/i-am-drunk/actions/runs/28399901373"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_LateNightVibesSeattle",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "LateNightVibesSeattle: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/LateNightVibesSeattle"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/LateNightVibesSeattle/actions/runs/23790461393"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_little-red-hen",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "little-red-hen: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/little-red-hen"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/little-red-hen/actions/runs/26454269215"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_minor-league-performers-tracker",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "minor-league-performers-tracker: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/minor-league-performers-tracker"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/minor-league-performers-tracker/actions/runs/28399916465"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_MN-Fun-Squad-Hall-of-Fame",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "MN-Fun-Squad-Hall-of-Fame: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/MN-Fun-Squad-Hall-of-Fame"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/MN-Fun-Squad-Hall-of-Fame/actions/runs/22094328382"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_ModernSportsIntelligenceDemo",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "ModernSportsIntelligenceDemo: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/ModernSportsIntelligenceDemo"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/ModernSportsIntelligenceDemo/actions/runs/28396085557"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_monthly-bible-study",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "monthly-bible-study: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/monthly-bible-study"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/monthly-bible-study/actions/runs/25328027554"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_name-that-canadian",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "name-that-canadian: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/name-that-canadian"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_nanoclaw",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "nanoclaw: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/nanoclaw"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_openclaw",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "openclaw: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/openclaw"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_party-commander",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "party-commander: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/party-commander"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/party-commander/actions/runs/26456640670"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_party-planner",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "party-planner: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/party-planner"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/party-planner/actions/runs/28361844141"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_pickin-potluck",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "pickin-potluck: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/pickin-potluck"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_pitchprops",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "pitchprops: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/pitchprops"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/pitchprops/actions/runs/28398507100"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_pov-analyzer",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "pov-analyzer: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/pov-analyzer"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/pov-analyzer/actions/runs/27124046994"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_pulse",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "pulse: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/pulse"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/pulse/actions/runs/27593211008"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_QQQQ",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "QQQQ: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/QQQQ"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/QQQQ/actions/runs/28400906370"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_retail-roadshow-scraper",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "retail-roadshow-scraper: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/retail-roadshow-scraper"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_SchaferFamilyCookbook",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "SchaferFamilyCookbook: in_progress",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/SchaferFamilyCookbook"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/SchaferFamilyCookbook/actions/runs/28399114500"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_scottsdale-trip",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "scottsdale-trip: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/scottsdale-trip"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_Seattle-Social-Demo",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "Seattle-Social-Demo: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/Seattle-Social-Demo"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/Seattle-Social-Demo/actions/runs/28399117682"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_SeattleSocial",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "SeattleSocial: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/SeattleSocial"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_seinfeld-trivia",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "seinfeld-trivia: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/seinfeld-trivia"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/seinfeld-trivia/actions/runs/26475700264"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_SiskelBot",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "SiskelBot: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/SiskelBot"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/SiskelBot/actions/runs/28400812065"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_social-circles",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "social-circles: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/social-circles"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/social-circles/actions/runs/28352411902"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_spine-scanner",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "spine-scanner: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/spine-scanner"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/spine-scanner/actions/runs/28365881552"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_st-paul-mobsters",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "st-paul-mobsters: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/st-paul-mobsters"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/st-paul-mobsters/actions/runs/27507845552"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_stagecraft",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "stagecraft: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/stagecraft"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/stagecraft/actions/runs/27729305594"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_Star-Wars-App-workspace",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "Star-Wars-App-workspace: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/Star-Wars-App-workspace"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_star-wars-card-tracker",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "star-wars-card-tracker: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/star-wars-card-tracker"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/star-wars-card-tracker/actions/runs/26614935127"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
-    },
-    {
-      "id": "evt_ci_StarWarsApp",
-      "source": "central-command",
-      "domain": "ci-health",
-      "severity": "medium",
-      "title": "StarWarsApp: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/StarWarsApp"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/StarWarsApp/actions/runs/27339533585"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "severity": "high",
+      "title": "budget-grocery-list: checks are failing",
+      "detail": "Failing on master: Deploy to GitHub Pages.",
+      "repo": "budget-grocery-list",
+      "link": "https://github.com/hondoentertainment/budget-grocery-list/actions/runs/39980148158",
+      "issueUrl": "https://github.com/hondoentertainment/budget-grocery-list/issues/new?title=budget-grocery-list%3A%20checks%20are%20failing&body=Failing%20on%20master%3A%20Deploy%20to%20GitHub%20Pages.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fbudget-grocery-list%2Factions%2Fruns%2F39980148158",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_StepSprint",
-      "source": "central-command",
+      "id": "ci:ethanol-free-gas",
       "domain": "ci-health",
-      "severity": "medium",
-      "title": "StepSprint: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/StepSprint"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/StepSprint/actions/runs/27856140513"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "severity": "high",
+      "title": "ethanol-free-gas: checks are failing",
+      "detail": "Failing on main: CI, Weekly station import.",
+      "repo": "ethanol-free-gas",
+      "link": "https://github.com/hondoentertainment/ethanol-free-gas/actions/runs/52328751806",
+      "issueUrl": "https://github.com/hondoentertainment/ethanol-free-gas/issues/new?title=ethanol-free-gas%3A%20checks%20are%20failing&body=Failing%20on%20main%3A%20CI%2C%20Weekly%20station%20import.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fethanol-free-gas%2Factions%2Fruns%2F52328751806",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_timberwolves-history",
-      "source": "central-command",
+      "id": "ci:SchaferFamilyCookbook",
       "domain": "ci-health",
-      "severity": "medium",
-      "title": "timberwolves-history: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/timberwolves-history"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/timberwolves-history/actions/runs/24960567873"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "severity": "high",
+      "title": "SchaferFamilyCookbook: checks are failing",
+      "detail": "Failing on main: Lighthouse CI.",
+      "repo": "SchaferFamilyCookbook",
+      "link": "https://github.com/hondoentertainment/SchaferFamilyCookbook/actions/runs/52291216454",
+      "issueUrl": "https://github.com/hondoentertainment/SchaferFamilyCookbook/issues/new?title=SchaferFamilyCookbook%3A%20checks%20are%20failing&body=Failing%20on%20main%3A%20Lighthouse%20CI.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2FSchaferFamilyCookbook%2Factions%2Fruns%2F52291216454",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_timing-optimization",
-      "source": "central-command",
+      "id": "ci:seinfeld-trivia",
       "domain": "ci-health",
-      "severity": "medium",
-      "title": "timing-optimization: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/timing-optimization"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "severity": "high",
+      "title": "seinfeld-trivia: checks are failing",
+      "detail": "Failing on main: CI.",
+      "repo": "seinfeld-trivia",
+      "link": "https://github.com/hondoentertainment/seinfeld-trivia/actions/runs/52505777811",
+      "issueUrl": "https://github.com/hondoentertainment/seinfeld-trivia/issues/new?title=seinfeld-trivia%3A%20checks%20are%20failing&body=Failing%20on%20main%3A%20CI.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fseinfeld-trivia%2Factions%2Fruns%2F52505777811",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_v0-games-library",
-      "source": "central-command",
+      "id": "ci:StepSprint",
       "domain": "ci-health",
-      "severity": "medium",
-      "title": "v0-games-library: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/v0-games-library"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/v0-games-library/actions/runs/28399898384"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "severity": "high",
+      "title": "StepSprint: checks are failing",
+      "detail": "Failing on master: Deploy to GitHub Pages.",
+      "repo": "StepSprint",
+      "link": "https://github.com/hondoentertainment/StepSprint/actions/runs/25356420112",
+      "issueUrl": "https://github.com/hondoentertainment/StepSprint/issues/new?title=StepSprint%3A%20checks%20are%20failing&body=Failing%20on%20master%3A%20Deploy%20to%20GitHub%20Pages.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2FStepSprint%2Factions%2Fruns%2F25356420112",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_v0-venn-with-friends",
-      "source": "central-command",
+      "id": "ci:the-portfolio",
       "domain": "ci-health",
-      "severity": "medium",
-      "title": "v0-venn-with-friends: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/v0-venn-with-friends"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "severity": "high",
+      "title": "the-portfolio: checks are failing",
+      "detail": "Failing on main: CI.",
+      "repo": "the-portfolio",
+      "link": "https://github.com/hondoentertainment/the-portfolio/actions/runs/28665175125",
+      "issueUrl": "https://github.com/hondoentertainment/the-portfolio/issues/new?title=the-portfolio%3A%20checks%20are%20failing&body=Failing%20on%20main%3A%20CI.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fthe-portfolio%2Factions%2Fruns%2F28665175125",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_VennWithFriendsDemo",
-      "source": "central-command",
-      "domain": "ci-health",
+      "id": "pulls:budget-grocery-list",
+      "domain": "review",
       "severity": "medium",
-      "title": "VennWithFriendsDemo: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/VennWithFriendsDemo"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "title": "budget-grocery-list: 1 pull request waiting over 14 days",
+      "detail": "Oldest: #3 fix(deps): bump vite-plugin-pwa for serialize-javascript 7",
+      "repo": "budget-grocery-list",
+      "link": "https://github.com/hondoentertainment/budget-grocery-list/pull/3",
+      "issueUrl": "https://github.com/hondoentertainment/budget-grocery-list/issues/new?title=budget-grocery-list%3A%201%20pull%20request%20waiting%20over%2014%20days&body=Oldest%3A%20%233%20fix(deps)%3A%20bump%20vite-plugin-pwa%20for%20serialize-javascript%207%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fbudget-grocery-list%2Fpull%2F3",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_Wanderlog",
-      "source": "central-command",
-      "domain": "ci-health",
+      "id": "pulls:central-command",
+      "domain": "review",
       "severity": "medium",
-      "title": "Wanderlog: completed",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/Wanderlog"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/Wanderlog/actions/runs/27851235902"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "title": "central-command: 1 pull request waiting over 14 days",
+      "detail": "Oldest: #14 Patch fixable npm audit highs in the lockfile",
+      "repo": "central-command",
+      "link": "https://github.com/hondoentertainment/central-command/pull/14",
+      "issueUrl": "https://github.com/hondoentertainment/central-command/issues/new?title=central-command%3A%201%20pull%20request%20waiting%20over%2014%20days&body=Oldest%3A%20%2314%20Patch%20fixable%20npm%20audit%20highs%20in%20the%20lockfile%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fcentral-command%2Fpull%2F14",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_ci_world-sports",
-      "source": "central-command",
-      "domain": "ci-health",
+      "id": "pulls:ComedyCountry",
+      "domain": "review",
       "severity": "medium",
-      "title": "world-sports: unknown",
-      "entity": {
-        "type": "repo",
-        "id": "hondoentertainment/world-sports"
-      },
-      "generatedAt": "2026-06-29T13:46:21.344Z"
+      "title": "ComedyCountry: 3 pull requests waiting over 14 days",
+      "detail": "Oldest: #24 Upgrade serialize-javascript to 7 via workbox-build 7.4.1",
+      "repo": "ComedyCountry",
+      "link": "https://github.com/hondoentertainment/ComedyCountry/pulls",
+      "issueUrl": "https://github.com/hondoentertainment/ComedyCountry/issues/new?title=ComedyCountry%3A%203%20pull%20requests%20waiting%20over%2014%20days&body=Oldest%3A%20%2324%20Upgrade%20serialize-javascript%20to%207%20via%20workbox-build%207.4.1%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2FComedyCountry%2Fpulls",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
-      "id": "evt_deploy_star-wars",
-      "source": "central-command",
-      "domain": "deploy-release",
-      "severity": "medium",
-      "title": "Star Wars App has no production URL",
-      "entity": {
-        "type": "app",
-        "id": "star-wars"
-      },
-      "links": {
-        "github": "https://github.com/hondoentertainment/Star-Wars-App-workspace"
-      },
-      "generatedAt": "2026-12-29T12:10:49.789Z"
+      "id": "pulls:cowboy-disco-party",
+      "domain": "review",
+      "severity": "medium",
+      "title": "cowboy-disco-party: 1 pull request waiting over 14 days",
+      "detail": "Oldest: #30 Bump @vercel/blob to clear npm audit highs",
+      "repo": "cowboy-disco-party",
+      "link": "https://github.com/hondoentertainment/cowboy-disco-party/pull/30",
+      "issueUrl": "https://github.com/hondoentertainment/cowboy-disco-party/issues/new?title=cowboy-disco-party%3A%201%20pull%20request%20waiting%20over%2014%20days&body=Oldest%3A%20%2330%20Bump%20%40vercel%2Fblob%20to%20clear%20npm%20audit%20highs%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fcowboy-disco-party%2Fpull%2F30",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "pulls:party-planner",
+      "domain": "review",
+      "severity": "medium",
+      "title": "party-planner: 3 pull requests waiting over 14 days",
+      "detail": "Oldest: #60 chore(deps)(deps-dev): bump vite-plugin-pwa from 1.3.0 to 2.0.0",
+      "repo": "party-planner",
+      "link": "https://github.com/hondoentertainment/party-planner/pulls",
+      "issueUrl": "https://github.com/hondoentertainment/party-planner/issues/new?title=party-planner%3A%203%20pull%20requests%20waiting%20over%2014%20days&body=Oldest%3A%20%2360%20chore(deps)(deps-dev)%3A%20bump%20vite-plugin-pwa%20from%201.3.0%20to%202.0.0%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fparty-planner%2Fpulls",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "pulls:QQQQ",
+      "domain": "review",
+      "severity": "medium",
+      "title": "QQQQ: 3 pull requests waiting over 14 days",
+      "detail": "Oldest: #24 fix: override undici 5.28.4 to 6.29.1 under @vercel/node",
+      "repo": "QQQQ",
+      "link": "https://github.com/hondoentertainment/QQQQ/pulls",
+      "issueUrl": "https://github.com/hondoentertainment/QQQQ/issues/new?title=QQQQ%3A%203%20pull%20requests%20waiting%20over%2014%20days&body=Oldest%3A%20%2324%20fix%3A%20override%20undici%205.28.4%20to%206.29.1%20under%20%40vercel%2Fnode%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2FQQQQ%2Fpulls",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "pulls:reading-room",
+      "domain": "review",
+      "severity": "medium",
+      "title": "reading-room: 1 pull request waiting over 14 days",
+      "detail": "Oldest: #3 Add twenty essays to the shelf",
+      "repo": "reading-room",
+      "link": "https://github.com/hondoentertainment/reading-room/pull/3",
+      "issueUrl": "https://github.com/hondoentertainment/reading-room/issues/new?title=reading-room%3A%201%20pull%20request%20waiting%20over%2014%20days&body=Oldest%3A%20%233%20Add%20twenty%20essays%20to%20the%20shelf%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Freading-room%2Fpull%2F3",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "pulls:SchaferFamilyCookbook",
+      "domain": "review",
+      "severity": "medium",
+      "title": "SchaferFamilyCookbook: 1 pull request waiting over 14 days",
+      "detail": "Oldest: #269 chore(deps): bump sharp from 0.35.5 to 0.35.6",
+      "repo": "SchaferFamilyCookbook",
+      "link": "https://github.com/hondoentertainment/SchaferFamilyCookbook/pull/269",
+      "issueUrl": "https://github.com/hondoentertainment/SchaferFamilyCookbook/issues/new?title=SchaferFamilyCookbook%3A%201%20pull%20request%20waiting%20over%2014%20days&body=Oldest%3A%20%23269%20chore(deps)%3A%20bump%20sharp%20from%200.35.5%20to%200.35.6%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2FSchaferFamilyCookbook%2Fpull%2F269",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "pulls:seattle-home-tickets",
+      "domain": "review",
+      "severity": "medium",
+      "title": "seattle-home-tickets: 3 pull requests waiting over 14 days",
+      "detail": "Oldest: #59 Bump react-dom from 19.3.0 to 19.3.1",
+      "repo": "seattle-home-tickets",
+      "link": "https://github.com/hondoentertainment/seattle-home-tickets/pulls",
+      "issueUrl": "https://github.com/hondoentertainment/seattle-home-tickets/issues/new?title=seattle-home-tickets%3A%203%20pull%20requests%20waiting%20over%2014%20days&body=Oldest%3A%20%2359%20Bump%20react-dom%20from%2019.3.0%20to%2019.3.1%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fseattle-home-tickets%2Fpulls",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "pulls:SiskelBot",
+      "domain": "review",
+      "severity": "medium",
+      "title": "SiskelBot: 7 pull requests waiting over 14 days",
+      "detail": "Oldest: #100 Refresh lockfile for non-major npm audit fixes",
+      "repo": "SiskelBot",
+      "link": "https://github.com/hondoentertainment/SiskelBot/pulls",
+      "issueUrl": "https://github.com/hondoentertainment/SiskelBot/issues/new?title=SiskelBot%3A%207%20pull%20requests%20waiting%20over%2014%20days&body=Oldest%3A%20%23100%20Refresh%20lockfile%20for%20non-major%20npm%20audit%20fixes%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2FSiskelBot%2Fpulls",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:autoresearch",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "autoresearch: no changes in 283 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "autoresearch",
+      "link": "https://github.com/hondoentertainment/autoresearch",
+      "issueUrl": "https://github.com/hondoentertainment/autoresearch/issues/new?title=autoresearch%3A%20no%20changes%20in%20283%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fautoresearch",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:competition",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "competition: no changes in 269 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "competition",
+      "link": "https://github.com/hondoentertainment/competition",
+      "issueUrl": "https://github.com/hondoentertainment/competition/issues/new?title=competition%3A%20no%20changes%20in%20269%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fcompetition",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:deep-seats1",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "deep-seats1: no changes in 285 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "deep-seats1",
+      "link": "https://github.com/hondoentertainment/deep-seats1",
+      "issueUrl": "https://github.com/hondoentertainment/deep-seats1/issues/new?title=deep-seats1%3A%20no%20changes%20in%20285%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fdeep-seats1",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:fuzzy-octo-broccoli",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "fuzzy-octo-broccoli: no changes in 275 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "fuzzy-octo-broccoli",
+      "link": "https://github.com/hondoentertainment/fuzzy-octo-broccoli",
+      "issueUrl": "https://github.com/hondoentertainment/fuzzy-octo-broccoli/issues/new?title=fuzzy-octo-broccoli%3A%20no%20changes%20in%20275%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Ffuzzy-octo-broccoli",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:high-school-sports-master-db",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "high-school-sports-master-db: no changes in 286 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "high-school-sports-master-db",
+      "link": "https://github.com/hondoentertainment/high-school-sports-master-db",
+      "issueUrl": "https://github.com/hondoentertainment/high-school-sports-master-db/issues/new?title=high-school-sports-master-db%3A%20no%20changes%20in%20286%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fhigh-school-sports-master-db",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:nanoclaw",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "nanoclaw: no changes in 275 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "nanoclaw",
+      "link": "https://github.com/hondoentertainment/nanoclaw",
+      "issueUrl": "https://github.com/hondoentertainment/nanoclaw/issues/new?title=nanoclaw%3A%20no%20changes%20in%20275%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fnanoclaw",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:openclaw",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "openclaw: no changes in 292 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "openclaw",
+      "link": "https://github.com/hondoentertainment/openclaw",
+      "issueUrl": "https://github.com/hondoentertainment/openclaw/issues/new?title=openclaw%3A%20no%20changes%20in%20292%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fopenclaw",
+      "firstSeen": "2026-12-29T18:52:20.628Z"
+    }
+  ],
+  "repos": [
+    {
+      "name": "poetry-prompts",
+      "url": "https://github.com/hondoentertainment/poetry-prompts",
+      "description": "Browseable poetry writing prompts (1100)",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T18:52:16Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://poetry-prompts-site.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "Wanderlog",
+      "url": "https://github.com/hondoentertainment/Wanderlog",
+      "description": "Wanderlog",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:52:16Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-06-19T22:28:03Z"
+      },
+      "site": {
+        "url": "https://wanderlog-travel-tracker.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "AIKnowledgeBase",
+      "url": "https://github.com/hondoentertainment/AIKnowledgeBase",
+      "description": "My personal AI knowledge base",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:52:15Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-10-23T15:39:21Z"
+      },
+      "site": {
+        "url": "https://ai-knowledge-base-eta.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "recipe-builder",
+      "url": "https://github.com/hondoentertainment/recipe-builder",
+      "description": "Select photos from Google Photos, extract recipes with AI, and export to Word.",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:52:13Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://recipe-builder-beta.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "budget-grocery-list",
+      "url": "https://github.com/hondoentertainment/budget-grocery-list",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T18:52:11Z",
+      "ci": {
+        "state": "failing",
+        "failing": [
+          {
+            "workflow": "Deploy to GitHub Pages",
+            "url": "https://github.com/hondoentertainment/budget-grocery-list/actions/runs/39980148158",
+            "at": "2026-10-23T15:39:29Z"
+          }
+        ],
+        "lastRunAt": "2026-10-23T15:39:29Z"
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "central-command",
+      "url": "https://github.com/hondoentertainment/central-command",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "codex/recommend-next-steps-for-site",
+      "pushedAt": "2026-12-29T18:52:11Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://central-command-self.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "ModernSportsIntelligenceDemo",
+      "url": "https://github.com/hondoentertainment/ModernSportsIntelligenceDemo",
+      "description": "ModernSportsIntelligenceDemo",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:52:10Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T18:02:34Z"
+      },
+      "site": {
+        "url": "https://modern-sports-intelligence-demo.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "st-paul-mobsters",
+      "url": "https://github.com/hondoentertainment/st-paul-mobsters",
+      "description": "St. Paul MN history — Prohibition & mobsters reference (Vite + React)",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:52:08Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:30Z"
+      },
+      "site": {
+        "url": "https://st-paul-mobsters.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "portfolio-ops",
+      "url": "https://github.com/hondoentertainment/portfolio-ops",
+      "description": "Central agent context hub — CI/deploy ingestion and morning brief",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:52:07Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T12:10:39Z"
+      },
+      "site": {
+        "url": "https://portfolio-ops-seven.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "seattle-home-tickets",
+      "url": "https://github.com/hondoentertainment/seattle-home-tickets",
+      "description": "Full-season Seattle home sports calendar with searchable/sortable ticket price estimates",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:52:03Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T15:05:40Z"
+      },
+      "site": {
+        "url": "https://seattle-home-tickets.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "fargo-flooring-2",
+      "url": "https://github.com/hondoentertainment/fargo-flooring-2",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T18:51:59Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://fargo-flooring-2.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "little-red-hen",
+      "url": "https://github.com/hondoentertainment/little-red-hen",
+      "description": "The Little Red Hen - Seattle's legendary home of live country entertainment",
+      "language": "HTML",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T18:51:52Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T18:51:56Z"
+      },
+      "site": {
+        "url": "https://little-red-hen.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "hoops-intel",
+      "url": "https://github.com/hondoentertainment/hoops-intel",
+      "description": "Hoops Intel — Daily NBA Intelligence Dashboard. Live at hoopsintel.net",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T18:42:05Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T18:46:17Z"
+      },
+      "site": {
+        "url": "https://hoopsintel.net/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "QQQQ",
+      "url": "https://github.com/hondoentertainment/QQQQ",
+      "description": "Stock Analysis for QQQQ",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "claude/qqqq-component-tracker-O4OBc",
+      "pushedAt": "2026-12-29T18:33:34Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T18:32:58Z"
+      },
+      "site": {
+        "url": "https://qqqq-plum.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "day2-big-dance",
+      "url": "https://github.com/hondoentertainment/day2-big-dance",
+      "description": "NCAA Day 2 ATS picks (FastAPI + Vercel)",
+      "language": "Python",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T12:36:27Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T12:36:00Z"
+      },
+      "site": {
+        "url": "https://day2-big-dance.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "HockeyPlayoffs26",
+      "url": "https://github.com/hondoentertainment/HockeyPlayoffs26",
+      "description": "NHL Hockey Playoffs 26",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "claude/nhl-bracket-scorer-lRxEk",
+      "pushedAt": "2026-12-29T11:01:10Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T11:01:14Z"
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "party-planner",
+      "url": "https://github.com/hondoentertainment/party-planner",
+      "description": "Collaborative party planning app — multi-event, calendar, food/drinks/music/decor/setup, Partiful integration. Vite + React + Supabase.",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T11:00:13Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:58:39Z"
+      },
+      "site": {
+        "url": "https://party-planner-five.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "SeattleSocial",
+      "url": "https://github.com/hondoentertainment/SeattleSocial",
+      "description": "Seattle Social Site",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:58:01Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:58:04Z"
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "Chromacloset",
+      "url": "https://github.com/hondoentertainment/Chromacloset",
+      "description": "chromacloset closet by color",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:54Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:56Z"
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "Seattle-Social-Demo",
+      "url": "https://github.com/hondoentertainment/Seattle-Social-Demo",
+      "description": "SeattleSocial",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:52Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:55Z"
+      },
+      "site": {
+        "url": "https://seattle-social-demo.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "timing-optimization",
+      "url": "https://github.com/hondoentertainment/timing-optimization",
+      "description": "Allocate 168 hours every week across your interests",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:37Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:40Z"
+      },
+      "site": {
+        "url": "https://timing-optimization.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "ai-life",
+      "url": "https://github.com/hondoentertainment/ai-life",
+      "description": "AI Life Coverage - track life OS sections and integration spine",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:29Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:32Z"
+      },
+      "site": {
+        "url": "https://ai-life-nu.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "daily-ten",
+      "url": "https://github.com/hondoentertainment/daily-ten",
+      "description": "Daily Tens — Supabase backend and Vite web",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:27Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:30Z"
+      },
+      "site": {
+        "url": "https://daily-ten-orcin.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "LateNightVibesSeattle",
+      "url": "https://github.com/hondoentertainment/LateNightVibesSeattle",
+      "description": "LateNightVenues",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:26Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:29Z"
+      },
+      "site": {
+        "url": "https://late-night-vibes-seattle.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "name-that-canadian",
+      "url": "https://github.com/hondoentertainment/name-that-canadian",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:24Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:27Z"
+      },
+      "site": {
+        "url": "https://name-that-canadian.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "seinfeld-trivia",
+      "url": "https://github.com/hondoentertainment/seinfeld-trivia",
+      "description": "Seinfeld episode trivia powered by fan script transcripts (SeinfeldScripts.com)",
+      "language": "HTML",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:20Z",
+      "ci": {
+        "state": "failing",
+        "failing": [
+          {
+            "workflow": "CI",
+            "url": "https://github.com/hondoentertainment/seinfeld-trivia/actions/runs/52505777811",
+            "at": "2026-12-29T10:57:24Z"
+          }
+        ],
+        "lastRunAt": "2026-12-29T10:57:24Z"
+      },
+      "site": {
+        "url": "https://seinfeld-trivia-navy.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "canadian-ice-breaker",
+      "url": "https://github.com/hondoentertainment/canadian-ice-breaker",
+      "description": "Canadian Tuxedo Party ice breaker questions website",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:15Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:19Z"
+      },
+      "site": {
+        "url": "https://canadian-ice-breaker.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "canadian-tuxedo-party",
+      "url": "https://github.com/hondoentertainment/canadian-tuxedo-party",
+      "description": "Event website for the Canadian Tuxedo Party — May 30, 2026",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:15Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:18Z"
+      },
+      "site": {
+        "url": "https://canadian-tuxedo-party.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "christmas-at-the-chateau",
+      "url": "https://github.com/hondoentertainment/christmas-at-the-chateau",
+      "description": "Invitation site for Christmas at the Chateau Holiday Party.",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:15Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:18Z"
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "cowboy-disco-party",
+      "url": "https://github.com/hondoentertainment/cowboy-disco-party",
+      "description": "Event site for the Cowboy Disco Party in Seattle, Saturday, September 19, 2026. Country and disco share the night.",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:15Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:20Z"
+      },
+      "site": {
+        "url": "https://cowboy-disco-party.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "party-commander",
+      "url": "https://github.com/hondoentertainment/party-commander",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:15Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:18Z"
+      },
+      "site": {
+        "url": "https://party-commander.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "MN-Fun-Squad-Hall-of-Fame",
+      "url": "https://github.com/hondoentertainment/MN-Fun-Squad-Hall-of-Fame",
+      "description": "64-team tournament bracket generator with interactive HTML/JS picker and Python PDF generator",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T10:57:13Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:16Z"
+      },
+      "site": {
+        "url": "https://mn-fun-squad-hall-of-fame.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "hockey26",
+      "url": "https://github.com/hondoentertainment/hockey26",
+      "description": "Stanley Cup playoff pool: Vite, 1-2-4-8 scoring",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T10:57:07Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:10Z"
+      },
+      "site": {
+        "url": "https://hockey26-pool.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "pitchprops",
+      "url": "https://github.com/hondoentertainment/pitchprops",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T10:57:00Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:57:03Z"
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "GolfChallenge",
+      "url": "https://github.com/hondoentertainment/GolfChallenge",
+      "description": "Master's to US Open",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "claude/golf-betting-platform-fqv2j",
+      "pushedAt": "2026-12-29T10:56:53Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://golf-challenge.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "timberwolves-history",
+      "url": "https://github.com/hondoentertainment/timberwolves-history",
+      "description": "Minnesota Timberwolves franchise archive (Next.js)",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T10:56:46Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T10:56:49Z"
+      },
+      "site": {
+        "url": "https://timberwolves-history.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "ComedyCountry",
+      "url": "https://github.com/hondoentertainment/ComedyCountry",
+      "description": "Comedy Country",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T07:12:35Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-10-03T17:14:31Z"
+      },
+      "site": {
+        "url": "https://comedy-country.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "StepSprint",
+      "url": "https://github.com/hondoentertainment/StepSprint",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T06:47:46Z",
+      "ci": {
+        "state": "failing",
+        "failing": [
+          {
+            "workflow": "Deploy to GitHub Pages",
+            "url": "https://github.com/hondoentertainment/StepSprint/actions/runs/25356420112",
+            "at": "2026-05-05T03:34:03Z"
+          }
+        ],
+        "lastRunAt": "2026-06-20T01:30:29Z"
+      },
+      "site": {
+        "url": "https://stepsprint.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "trait-evaluator",
+      "url": "https://github.com/hondoentertainment/trait-evaluator",
+      "description": "Dating profile trait evaluator (HIT/STAND/BUST) powered by Grok",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T01:42:23Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "reading-room",
+      "url": "https://github.com/hondoentertainment/reading-room",
+      "description": "Kyle's Reading Room — a personal shelf for essays, with links to the originals and notes kept in the browser.",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-29T01:37:12Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://reading-room-khaki.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "retail-roadshow-scraper",
+      "url": "https://github.com/hondoentertainment/retail-roadshow-scraper",
+      "description": "Automation agent that scrapes slide decks from RetailRoadshow and compiles them into Google Docs",
+      "language": "Python",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-29T01:36:46Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://retail-roadshow-scraper.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "giant-schrodinger",
+      "url": "https://github.com/hondoentertainment/giant-schrodinger",
+      "description": "A creative multiplayer party game where players connect two random concepts with witty, clever phrases",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T23:58:11Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T15:00:42Z"
+      },
+      "site": {
+        "url": "https://giant-schrodinger.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "pov-analyzer",
+      "url": "https://github.com/hondoentertainment/pov-analyzer",
+      "description": "Local POV review UI with Express API and Ollama",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T20:50:30Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-06-08T08:02:03Z"
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "ten-songs-of-my-life",
+      "url": "https://github.com/hondoentertainment/ten-songs-of-my-life",
+      "description": "A Pinterest-style mood board of ten life-stage songs",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T20:47:41Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://ten-songs-of-my-life.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "SiskelBot",
+      "url": "https://github.com/hondoentertainment/SiskelBot",
+      "description": "New Agent Bot",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T20:47:38Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-28T20:57:00Z"
+      },
+      "site": {
+        "url": "https://siskelbot.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "monthly-bible-study",
+      "url": "https://github.com/hondoentertainment/monthly-bible-study",
+      "description": "Monthly community Bible study site",
+      "language": "HTML",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T20:43:43Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-05-04T15:32:29Z"
+      },
+      "site": {
+        "url": "https://monthly-bible-study.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "creative-hub",
+      "url": "https://github.com/hondoentertainment/creative-hub",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T20:41:40Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-05-26T15:04:52Z"
+      },
+      "site": {
+        "url": "https://creative-hub-omega.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "pulse",
+      "url": "https://github.com/hondoentertainment/pulse",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T16:00:18Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T04:53:24Z"
+      },
+      "site": {
+        "url": "https://pulse-chi-nine.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "stagecraft",
+      "url": "https://github.com/hondoentertainment/stagecraft",
+      "description": "Professional playwright script formatter with live preview and export",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T15:56:47Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-28T08:46:06Z"
+      },
+      "site": {
+        "url": "https://stagecraft-drab.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "ethanol-free-gas",
+      "url": "https://github.com/hondoentertainment/ethanol-free-gas",
+      "description": "Ethanol-free (E0) fuel finder for boats, classic cars, and small engines",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T15:42:54Z",
+      "ci": {
+        "state": "failing",
+        "failing": [
+          {
+            "workflow": "CI",
+            "url": "https://github.com/hondoentertainment/ethanol-free-gas/actions/runs/52328751806",
+            "at": "2026-12-28T15:42:57Z"
+          },
+          {
+            "workflow": "Weekly station import",
+            "url": "https://github.com/hondoentertainment/ethanol-free-gas/actions/runs/33298206676",
+            "at": "2026-08-30T07:00:51Z"
+          }
+        ],
+        "lastRunAt": "2026-12-28T15:42:57Z"
+      },
+      "site": {
+        "url": "https://ethanol-free-gas-git-main-hondo4185-5820s-projects.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "nhl-82-0",
+      "url": "https://github.com/hondoentertainment/nhl-82-0",
+      "description": "Draft NHL legends across franchises and decades, then chase a perfect 82-0 season.",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T15:42:49Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-28T15:42:53Z"
+      },
+      "site": {
+        "url": "https://nhl-82-0-three.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "mlb-162-0",
+      "url": "https://github.com/hondoentertainment/mlb-162-0",
+      "description": "162-0 — Draft MLB legends across franchises and decades, chase a perfect season",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T15:42:48Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-28T15:42:51Z"
+      },
+      "site": {
+        "url": "https://162-amber.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "spine-scanner",
+      "url": "https://github.com/hondoentertainment/spine-scanner",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T14:57:27Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-29T09:04:13Z"
+      },
+      "site": {
+        "url": "https://spine-scanner.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "bible-app",
+      "url": "https://github.com/hondoentertainment/bible-app",
+      "description": "NIV Bible subject search — find verses by topic",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-28T03:46:28Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-09-21T09:12:19Z"
+      },
+      "site": {
+        "url": "https://bible-app-bice-ten.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "github-digest-agent-v2",
+      "url": "https://github.com/hondoentertainment/github-digest-agent-v2",
+      "description": "AI-powered GitHub digest agent with web dashboard — scans repos, generates Claude-powered summaries, emails digests, and serves a real-time dashboard.",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "master",
+      "pushedAt": "2026-12-28T03:45:20Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-08-13T14:25:10Z"
+      },
+      "site": {
+        "url": "https://github-digest-agent-v2.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "SchaferFamilyCookbook",
+      "url": "https://github.com/hondoentertainment/SchaferFamilyCookbook",
+      "description": "SchaferFamilyCookBook1",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-26T19:33:22Z",
+      "ci": {
+        "state": "failing",
+        "failing": [
+          {
+            "workflow": "Lighthouse CI",
+            "url": "https://github.com/hondoentertainment/SchaferFamilyCookbook/actions/runs/52291216454",
+            "at": "2026-12-28T12:05:20Z"
+          }
+        ],
+        "lastRunAt": "2026-12-28T12:05:20Z"
+      },
+      "site": {
+        "url": "https://schafer-family-cookbook.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "hondoentertainment",
+      "url": "https://github.com/hondoentertainment/hondoentertainment",
+      "description": "My public README",
+      "language": null,
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-20T15:32:01Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "VennWithFriendsDemo",
+      "url": "https://github.com/hondoentertainment/VennWithFriendsDemo",
+      "description": "VennwithFriendsDemo",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-10-23T16:10:15Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-10-23T16:10:19Z"
+      },
+      "site": {
+        "url": "https://venn-with-friends.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "the-portfolio",
+      "url": "https://github.com/hondoentertainment/the-portfolio",
+      "description": "Portfolio command center — systems architecture, operational fronts, reports, and central agent UI",
+      "language": null,
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-07-04T10:51:00Z",
+      "ci": {
+        "state": "failing",
+        "failing": [
+          {
+            "workflow": "CI",
+            "url": "https://github.com/hondoentertainment/the-portfolio/actions/runs/28665175125",
+            "at": "2026-07-03T13:56:54Z"
+          }
+        ],
+        "lastRunAt": "2026-07-03T13:56:54Z"
+      },
+      "site": {
+        "url": "https://the-portfolio-kappa.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "competition",
+      "url": "https://github.com/hondoentertainment/competition",
+      "description": "golf competition app",
+      "language": null,
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-04-03T23:50:43Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "fuzzy-octo-broccoli",
+      "url": "https://github.com/hondoentertainment/fuzzy-octo-broccoli",
+      "description": "Openclaw repo ",
+      "language": null,
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-03-29T13:15:51Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "nanoclaw",
+      "url": "https://github.com/hondoentertainment/nanoclaw",
+      "description": "A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK",
+      "language": null,
+      "fork": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-03-28T21:08:47Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://nanoclaw.dev/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "autoresearch",
+      "url": "https://github.com/hondoentertainment/autoresearch",
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "language": null,
+      "fork": true,
+      "defaultBranch": "master",
+      "pushedAt": "2026-03-21T02:13:39Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "deep-seats1",
+      "url": "https://github.com/hondoentertainment/deep-seats1",
+      "description": "deep seats test",
+      "language": "HTML",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-03-18T19:03:08Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "high-school-sports-master-db",
+      "url": "https://github.com/hondoentertainment/high-school-sports-master-db",
+      "description": "",
+      "language": "Python",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-03-18T11:24:24Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": null,
+        "state": "none",
+        "status": null
+      }
+    },
+    {
+      "name": "openclaw",
+      "url": "https://github.com/hondoentertainment/openclaw",
+      "description": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 ",
+      "language": "TypeScript",
+      "fork": true,
+      "defaultBranch": "main",
+      "pushedAt": "2026-03-11T23:13:30Z",
+      "ci": {
+        "state": "none",
+        "failing": [],
+        "lastRunAt": null
+      },
+      "site": {
+        "url": "https://openclaw.ai/",
+        "state": "up",
+        "status": 200
+      }
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "open": 23,
+      "critical": 0,
+      "high": 6
     }
   ]
 }
