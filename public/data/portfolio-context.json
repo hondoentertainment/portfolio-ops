@@ -1,7 +1,7 @@
 {
   "version": 2,
   "owner": "hondoentertainment",
-  "generatedAt": "2026-12-30T12:10:30.294Z",
+  "generatedAt": "2026-12-31T12:10:32.513Z",
   "sources": {
     "github": "live",
     "pulls": "live",
@@ -10,14 +10,14 @@
   },
   "summary": {
     "repoCount": 66,
-    "ciIssueCount": 5,
-    "ciPassing": 48,
+    "ciIssueCount": 6,
+    "ciPassing": 47,
     "deployProjectCount": 52,
     "sitesUp": 52,
-    "openPulls": 68,
-    "openEvents": 22,
+    "openPulls": 87,
+    "openEvents": 24,
     "critical": 0,
-    "high": 5
+    "high": 6
   },
   "morningBrief": {
     "topActions": [
@@ -36,6 +36,13 @@
         "link": "https://github.com/hondoentertainment/ethanol-free-gas/actions/runs/52328751806"
       },
       {
+        "id": "ci:ModernSportsIntelligenceDemo",
+        "title": "ModernSportsIntelligenceDemo: checks are failing",
+        "severity": "high",
+        "domain": "ci-health",
+        "link": "https://github.com/hondoentertainment/ModernSportsIntelligenceDemo/actions/runs/52783166618"
+      },
+      {
         "id": "ci:SchaferFamilyCookbook",
         "title": "SchaferFamilyCookbook: checks are failing",
         "severity": "high",
@@ -48,23 +55,13 @@
         "severity": "high",
         "domain": "ci-health",
         "link": "https://github.com/hondoentertainment/seinfeld-trivia/actions/runs/52505777811"
-      },
-      {
-        "id": "ci:the-portfolio",
-        "title": "the-portfolio: checks are failing",
-        "severity": "high",
-        "domain": "ci-health",
-        "link": "https://github.com/hondoentertainment/the-portfolio/actions/runs/28665175125"
       }
     ],
-    "added": [],
-    "resolved": [
-      {
-        "id": "ci:StepSprint",
-        "title": "StepSprint: checks are failing",
-        "firstSeen": "2026-12-29T18:52:20.628Z"
-      }
+    "added": [
+      "ci:ModernSportsIntelligenceDemo",
+      "quiet:the-portfolio"
     ],
+    "resolved": [],
     "lifeOpenItems": null
   },
   "events": [
@@ -89,6 +86,17 @@
       "link": "https://github.com/hondoentertainment/ethanol-free-gas/actions/runs/52328751806",
       "issueUrl": "https://github.com/hondoentertainment/ethanol-free-gas/issues/new?title=ethanol-free-gas%3A%20checks%20are%20failing&body=Failing%20on%20main%3A%20CI%2C%20Weekly%20station%20import.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fethanol-free-gas%2Factions%2Fruns%2F52328751806",
       "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "ci:ModernSportsIntelligenceDemo",
+      "domain": "ci-health",
+      "severity": "high",
+      "title": "ModernSportsIntelligenceDemo: checks are failing",
+      "detail": "Failing on main: npm_and_yarn in /. for minimatch - Update #1838146342.",
+      "repo": "ModernSportsIntelligenceDemo",
+      "link": "https://github.com/hondoentertainment/ModernSportsIntelligenceDemo/actions/runs/52783166618",
+      "issueUrl": "https://github.com/hondoentertainment/ModernSportsIntelligenceDemo/issues/new?title=ModernSportsIntelligenceDemo%3A%20checks%20are%20failing&body=Failing%20on%20main%3A%20npm_and_yarn%20in%20%2F.%20for%20minimatch%20-%20Update%20%231838146342.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2FModernSportsIntelligenceDemo%2Factions%2Fruns%2F52783166618",
+      "firstSeen": "2026-12-31T12:10:32.513Z"
     },
     {
       "id": "ci:SchaferFamilyCookbook",
@@ -237,78 +245,89 @@
       "id": "quiet:autoresearch",
       "domain": "upkeep",
       "severity": "low",
-      "title": "autoresearch: no changes in 284 days",
+      "title": "autoresearch: no changes in 285 days",
       "detail": "Decide whether to pick it up again or archive it.",
       "repo": "autoresearch",
       "link": "https://github.com/hondoentertainment/autoresearch",
-      "issueUrl": "https://github.com/hondoentertainment/autoresearch/issues/new?title=autoresearch%3A%20no%20changes%20in%20284%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fautoresearch",
+      "issueUrl": "https://github.com/hondoentertainment/autoresearch/issues/new?title=autoresearch%3A%20no%20changes%20in%20285%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fautoresearch",
       "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
       "id": "quiet:competition",
       "domain": "upkeep",
       "severity": "low",
-      "title": "competition: no changes in 270 days",
+      "title": "competition: no changes in 271 days",
       "detail": "Decide whether to pick it up again or archive it.",
       "repo": "competition",
       "link": "https://github.com/hondoentertainment/competition",
-      "issueUrl": "https://github.com/hondoentertainment/competition/issues/new?title=competition%3A%20no%20changes%20in%20270%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fcompetition",
+      "issueUrl": "https://github.com/hondoentertainment/competition/issues/new?title=competition%3A%20no%20changes%20in%20271%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fcompetition",
       "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
       "id": "quiet:deep-seats1",
       "domain": "upkeep",
       "severity": "low",
-      "title": "deep-seats1: no changes in 286 days",
+      "title": "deep-seats1: no changes in 287 days",
       "detail": "Decide whether to pick it up again or archive it.",
       "repo": "deep-seats1",
       "link": "https://github.com/hondoentertainment/deep-seats1",
-      "issueUrl": "https://github.com/hondoentertainment/deep-seats1/issues/new?title=deep-seats1%3A%20no%20changes%20in%20286%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fdeep-seats1",
+      "issueUrl": "https://github.com/hondoentertainment/deep-seats1/issues/new?title=deep-seats1%3A%20no%20changes%20in%20287%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fdeep-seats1",
       "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
       "id": "quiet:fuzzy-octo-broccoli",
       "domain": "upkeep",
       "severity": "low",
-      "title": "fuzzy-octo-broccoli: no changes in 275 days",
+      "title": "fuzzy-octo-broccoli: no changes in 276 days",
       "detail": "Decide whether to pick it up again or archive it.",
       "repo": "fuzzy-octo-broccoli",
       "link": "https://github.com/hondoentertainment/fuzzy-octo-broccoli",
-      "issueUrl": "https://github.com/hondoentertainment/fuzzy-octo-broccoli/issues/new?title=fuzzy-octo-broccoli%3A%20no%20changes%20in%20275%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Ffuzzy-octo-broccoli",
+      "issueUrl": "https://github.com/hondoentertainment/fuzzy-octo-broccoli/issues/new?title=fuzzy-octo-broccoli%3A%20no%20changes%20in%20276%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Ffuzzy-octo-broccoli",
       "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
       "id": "quiet:high-school-sports-master-db",
       "domain": "upkeep",
       "severity": "low",
-      "title": "high-school-sports-master-db: no changes in 287 days",
+      "title": "high-school-sports-master-db: no changes in 288 days",
       "detail": "Decide whether to pick it up again or archive it.",
       "repo": "high-school-sports-master-db",
       "link": "https://github.com/hondoentertainment/high-school-sports-master-db",
-      "issueUrl": "https://github.com/hondoentertainment/high-school-sports-master-db/issues/new?title=high-school-sports-master-db%3A%20no%20changes%20in%20287%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fhigh-school-sports-master-db",
+      "issueUrl": "https://github.com/hondoentertainment/high-school-sports-master-db/issues/new?title=high-school-sports-master-db%3A%20no%20changes%20in%20288%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fhigh-school-sports-master-db",
       "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
       "id": "quiet:nanoclaw",
       "domain": "upkeep",
       "severity": "low",
-      "title": "nanoclaw: no changes in 276 days",
+      "title": "nanoclaw: no changes in 277 days",
       "detail": "Decide whether to pick it up again or archive it.",
       "repo": "nanoclaw",
       "link": "https://github.com/hondoentertainment/nanoclaw",
-      "issueUrl": "https://github.com/hondoentertainment/nanoclaw/issues/new?title=nanoclaw%3A%20no%20changes%20in%20276%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fnanoclaw",
+      "issueUrl": "https://github.com/hondoentertainment/nanoclaw/issues/new?title=nanoclaw%3A%20no%20changes%20in%20277%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fnanoclaw",
       "firstSeen": "2026-12-29T18:52:20.628Z"
     },
     {
       "id": "quiet:openclaw",
       "domain": "upkeep",
       "severity": "low",
-      "title": "openclaw: no changes in 293 days",
+      "title": "openclaw: no changes in 294 days",
       "detail": "Decide whether to pick it up again or archive it.",
       "repo": "openclaw",
       "link": "https://github.com/hondoentertainment/openclaw",
-      "issueUrl": "https://github.com/hondoentertainment/openclaw/issues/new?title=openclaw%3A%20no%20changes%20in%20293%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fopenclaw",
+      "issueUrl": "https://github.com/hondoentertainment/openclaw/issues/new?title=openclaw%3A%20no%20changes%20in%20294%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fopenclaw",
       "firstSeen": "2026-12-29T18:52:20.628Z"
+    },
+    {
+      "id": "quiet:the-portfolio",
+      "domain": "upkeep",
+      "severity": "low",
+      "title": "the-portfolio: no changes in 180 days",
+      "detail": "Decide whether to pick it up again or archive it.",
+      "repo": "the-portfolio",
+      "link": "https://github.com/hondoentertainment/the-portfolio",
+      "issueUrl": "https://github.com/hondoentertainment/the-portfolio/issues/new?title=the-portfolio%3A%20no%20changes%20in%20180%20days&body=Decide%20whether%20to%20pick%20it%20up%20again%20or%20archive%20it.%0A%0Ahttps%3A%2F%2Fgithub.com%2Fhondoentertainment%2Fthe-portfolio",
+      "firstSeen": "2026-12-31T12:10:32.513Z"
     }
   ],
   "repos": [
@@ -319,11 +338,11 @@
       "language": "TypeScript",
       "fork": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-30T08:14:01Z",
+      "pushedAt": "2026-12-31T08:14:16Z",
       "ci": {
         "state": "passing",
         "failing": [],
-        "lastRunAt": "2026-12-30T12:04:00Z"
+        "lastRunAt": "2026-12-31T12:04:04Z"
       },
       "site": {
         "url": "https://hoopsintel.net/",
@@ -332,20 +351,20 @@
       }
     },
     {
-      "name": "pulse",
-      "url": "https://github.com/hondoentertainment/pulse",
-      "description": "",
-      "language": "TypeScript",
+      "name": "QQQQ",
+      "url": "https://github.com/hondoentertainment/QQQQ",
+      "description": "Stock Analysis for QQQQ",
+      "language": "JavaScript",
       "fork": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-30T02:12:00Z",
+      "defaultBranch": "claude/qqqq-component-tracker-O4OBc",
+      "pushedAt": "2026-12-30T21:17:00Z",
       "ci": {
         "state": "passing",
         "failing": [],
-        "lastRunAt": "2026-12-30T04:53:31Z"
+        "lastRunAt": "2026-12-30T21:16:45Z"
       },
       "site": {
-        "url": "https://pulse-chi-nine.vercel.app/",
+        "url": "https://qqqq-plum.vercel.app/",
         "state": "up",
         "status": 200
       }
@@ -357,7 +376,7 @@
       "language": "TypeScript",
       "fork": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-30T02:06:52Z",
+      "pushedAt": "2026-12-30T16:57:29Z",
       "ci": {
         "state": "passing",
         "failing": [],
@@ -370,13 +389,32 @@
       }
     },
     {
+      "name": "pulse",
+      "url": "https://github.com/hondoentertainment/pulse",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-30T16:56:39Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-31T04:53:26Z"
+      },
+      "site": {
+        "url": "https://pulse-chi-nine.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
       "name": "SchaferFamilyCookbook",
       "url": "https://github.com/hondoentertainment/SchaferFamilyCookbook",
       "description": "SchaferFamilyCookBook1",
       "language": "TypeScript",
       "fork": false,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-30T01:51:20Z",
+      "pushedAt": "2026-12-30T16:55:31Z",
       "ci": {
         "state": "failing",
         "failing": [
@@ -386,10 +424,67 @@
             "at": "2026-12-28T12:05:20Z"
           }
         ],
-        "lastRunAt": "2026-12-30T01:59:04Z"
+        "lastRunAt": "2026-12-30T17:01:52Z"
       },
       "site": {
         "url": "https://schafer-family-cookbook.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "seattle-home-tickets",
+      "url": "https://github.com/hondoentertainment/seattle-home-tickets",
+      "description": "Full-season Seattle home sports calendar with searchable/sortable ticket price estimates",
+      "language": "TypeScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-30T15:06:26Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-30T15:05:31Z"
+      },
+      "site": {
+        "url": "https://seattle-home-tickets.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "day2-big-dance",
+      "url": "https://github.com/hondoentertainment/day2-big-dance",
+      "description": "NCAA Day 2 ATS picks (FastAPI + Vercel)",
+      "language": "Python",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-30T12:37:00Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-30T12:36:34Z"
+      },
+      "site": {
+        "url": "https://day2-big-dance.vercel.app/",
+        "state": "up",
+        "status": 200
+      }
+    },
+    {
+      "name": "portfolio-ops",
+      "url": "https://github.com/hondoentertainment/portfolio-ops",
+      "description": "Central agent context hub — CI/deploy ingestion and morning brief",
+      "language": "JavaScript",
+      "fork": false,
+      "defaultBranch": "main",
+      "pushedAt": "2026-12-30T12:10:41Z",
+      "ci": {
+        "state": "passing",
+        "failing": [],
+        "lastRunAt": "2026-12-30T12:10:20Z"
+      },
+      "site": {
+        "url": "https://portfolio-ops-seven.vercel.app/",
         "state": "up",
         "status": 200
       }
@@ -405,7 +500,7 @@
       "ci": {
         "state": "passing",
         "failing": [],
-        "lastRunAt": "2026-12-30T09:04:08Z"
+        "lastRunAt": "2026-12-31T09:04:08Z"
       },
       "site": {
         "url": "https://spine-scanner.vercel.app/",
@@ -433,25 +528,6 @@
       }
     },
     {
-      "name": "QQQQ",
-      "url": "https://github.com/hondoentertainment/QQQQ",
-      "description": "Stock Analysis for QQQQ",
-      "language": "JavaScript",
-      "fork": false,
-      "defaultBranch": "claude/qqqq-component-tracker-O4OBc",
-      "pushedAt": "2026-12-29T21:16:35Z",
-      "ci": {
-        "state": "passing",
-        "failing": [],
-        "lastRunAt": "2026-12-29T21:16:24Z"
-      },
-      "site": {
-        "url": "https://qqqq-plum.vercel.app/",
-        "state": "up",
-        "status": 200
-      }
-    },
-    {
       "name": "poetry-prompts",
       "url": "https://github.com/hondoentertainment/poetry-prompts",
       "description": "Browseable poetry writing prompts (1100)",
@@ -471,25 +547,6 @@
       }
     },
     {
-      "name": "seattle-home-tickets",
-      "url": "https://github.com/hondoentertainment/seattle-home-tickets",
-      "description": "Full-season Seattle home sports calendar with searchable/sortable ticket price estimates",
-      "language": "TypeScript",
-      "fork": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-29T18:54:25Z",
-      "ci": {
-        "state": "passing",
-        "failing": [],
-        "lastRunAt": "2026-12-29T18:53:29Z"
-      },
-      "site": {
-        "url": "https://seattle-home-tickets.vercel.app/",
-        "state": "up",
-        "status": 200
-      }
-    },
-    {
       "name": "reading-room",
       "url": "https://github.com/hondoentertainment/reading-room",
       "description": "Kyle's Reading Room — a personal shelf for essays, with links to the originals and notes kept in the browser.",
@@ -504,25 +561,6 @@
       },
       "site": {
         "url": "https://reading-room-khaki.vercel.app/",
-        "state": "up",
-        "status": 200
-      }
-    },
-    {
-      "name": "portfolio-ops",
-      "url": "https://github.com/hondoentertainment/portfolio-ops",
-      "description": "Central agent context hub — CI/deploy ingestion and morning brief",
-      "language": "JavaScript",
-      "fork": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-29T18:52:30Z",
-      "ci": {
-        "state": "passing",
-        "failing": [],
-        "lastRunAt": "2026-12-29T18:52:09Z"
-      },
-      "site": {
-        "url": "https://portfolio-ops-seven.vercel.app/",
         "state": "up",
         "status": 200
       }
@@ -694,9 +732,15 @@
       "defaultBranch": "main",
       "pushedAt": "2026-12-29T18:52:10Z",
       "ci": {
-        "state": "passing",
-        "failing": [],
-        "lastRunAt": "2026-12-30T12:03:34Z"
+        "state": "failing",
+        "failing": [
+          {
+            "workflow": "npm_and_yarn in /. for minimatch - Update #1838146342",
+            "url": "https://github.com/hondoentertainment/ModernSportsIntelligenceDemo/actions/runs/52783166618",
+            "at": "2026-12-30T15:40:53Z"
+          }
+        ],
+        "lastRunAt": "2026-12-31T12:03:42Z"
       },
       "site": {
         "url": "https://modern-sports-intelligence-demo.vercel.app/",
@@ -757,25 +801,6 @@
       },
       "site": {
         "url": "https://little-red-hen.vercel.app/",
-        "state": "up",
-        "status": 200
-      }
-    },
-    {
-      "name": "day2-big-dance",
-      "url": "https://github.com/hondoentertainment/day2-big-dance",
-      "description": "NCAA Day 2 ATS picks (FastAPI + Vercel)",
-      "language": "Python",
-      "fork": false,
-      "defaultBranch": "main",
-      "pushedAt": "2026-12-29T12:36:27Z",
-      "ci": {
-        "state": "passing",
-        "failing": [],
-        "lastRunAt": "2026-12-29T12:36:00Z"
-      },
-      "site": {
-        "url": "https://day2-big-dance.vercel.app/",
         "state": "up",
         "status": 200
       }
@@ -1253,7 +1278,7 @@
       "ci": {
         "state": "passing",
         "failing": [],
-        "lastRunAt": "2026-12-29T15:00:42Z"
+        "lastRunAt": "2026-12-30T15:00:49Z"
       },
       "site": {
         "url": "https://giant-schrodinger.vercel.app/",
@@ -1291,7 +1316,7 @@
       "ci": {
         "state": "passing",
         "failing": [],
-        "lastRunAt": "2026-12-28T20:57:00Z"
+        "lastRunAt": "2026-12-30T14:10:03Z"
       },
       "site": {
         "url": "https://siskelbot.vercel.app/",
@@ -1614,6 +1639,12 @@
       "open": 22,
       "critical": 0,
       "high": 5
+    },
+    {
+      "date": "2026-12-31",
+      "open": 24,
+      "critical": 0,
+      "high": 6
     }
   ]
 }
