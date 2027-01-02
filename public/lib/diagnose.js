@@ -51,6 +51,8 @@ export const CAUSES = [
     fix: 'Repeat the install locally with the same Node or Python version as the workflow.' },
   { id: 'deploy', label: 'Deployment fails', step: /deploy|publish|release/i,
     fix: 'Open the run and check the hosting account, project link and credentials.' },
+  { id: 'live', label: 'A check of the live site fails', step: /smoke|uptime|health.?check/i,
+    fix: 'Open the live site and compare it with what the check expects. The site may be down, moved or changed.' },
   { id: 'timeout', label: 'The run takes too long',
     text: /exceeded the maximum execution time|timed? ?out after|operation was canceled/i,
     fix: 'Find the step that hangs and give it its own time limit.' },
@@ -86,7 +88,7 @@ export function cleanLine(line) {
     .slice(0, 200)
 }
 
-const ERROR_LINE = /##\[error\]|\berror\b|\bfail(ed|ure)?\b|npm err!|✖|✘|not ok/i
+const ERROR_LINE = /##\[error\]|\berror\b|\bfail(ed|ure)\b|npm err!|✖|✘|not ok/i
 
 /** The lines of a log worth showing: real errors first, generic exit codes never. */
 export function errorLines(log) {

@@ -20,7 +20,7 @@ Each run is compared with the one before it, so the dashboard shows what is new,
 
 For every failing check it reads the failing step, its error messages and, in the daily run, the end of the log. From those it works out:
 
-- the **likely cause**, one of 16 known kinds such as a stale lockfile, a blocked audit or a missing secret
+- the **likely cause**, one of 17 known kinds such as a stale lockfile, a blocked audit or a missing secret
 - **when it broke**: the first failure after the last success, with the commit
 - **who else has it**: repos with the same cause are grouped, so the fix only has to be worked out once
 

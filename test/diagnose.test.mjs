@@ -37,6 +37,7 @@ test('without an error message the step name decides, then the job name', () => 
   assert.equal(classify({ step: 'Run npx playwright install chromium --with-deps' }), 'browser')
   assert.equal(classify({ step: 'Run npx playwright test' }), 'tests')
   assert.equal(classify({ step: 'Run stuff', job: 'build' }), 'build')
+  assert.equal(classify({ step: 'Run npm run smoke:prod' }), 'live')
   assert.equal(classify({}), 'unknown')
   assert.ok(CAUSES.every((c) => c.fix && c.label && (c.text || c.step)))
 })
@@ -47,7 +48,7 @@ test('published lines lose addresses, queries and keys but keep commit-sized ids
   assert.equal(cleanLine('token ghp_16C7e42F292c6912E7710c838347Ae178B4a bad'), 'token [hidden] bad')
   assert.equal(cleanLine('at commit 1a2b3c4'), 'at commit 1a2b3c4')
   assert.ok(cleanLine('x'.repeat(900)).length <= 200)
-  assert.deepEqual(errorLines('ok\n##[error]Process completed with exit code 1.\n##[error]Boom'), ['Boom'])
+  assert.deepEqual(errorLines('ok\n##[error]Process completed with exit code 1.\n##[error]Boom\n  fail-on-cache-miss: false'), ['Boom'])
 })
 
 test('the break is the first failure after the last success', () => {
