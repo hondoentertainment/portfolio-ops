@@ -1,11 +1,13 @@
-import { ageLabel, escapeHtml as esc, isStale, safeUrl, trendPoints, visibleEvents, visibleRepos } from './view.js'
+import { causeById, fixBrief, sharedCauses } from './lib/diagnose.js'
+import { checkAccount } from './live.js'
+import { ageLabel, breakLabel, escapeHtml as esc, isStale, parseOwner, safeUrl, trendPoints, visibleEvents, visibleRepos } from './view.js'
 
 const SNOOZE_KEY = 'portfolio-ops.snoozed'
 const SNOOZE_DAYS = 7
 const $ = (id) => document.getElementById(id)
 
 const CI_LABEL = { passing: 'Passing', failing: 'Failing', none: 'No checks', unknown: 'Not read' }
-const SITE_LABEL = { up: 'Up', down: 'Down', protected: 'Sign-in needed', unknown: 'No answer', none: 'No site' }
+const SITE_LABEL = { up: 'Up', reachable: 'Answers', unread: 'Not checked', down: 'Down', protected: 'Sign-in needed', unknown: 'No answer', none: 'No site' }
 
 let ctx
 const state = { severity: 'all', query: '', repoQuery: '', showSnoozed: false, snoozed: readSnoozed() }
@@ -44,6 +46,7 @@ function renderSummary() {
   const { added, resolved, lifeOpenItems } = ctx.morningBrief
   const titles = new Map(ctx.events.map((e) => [e.id, e.title]))
   const list = (items) => (items.length ? `<ul>${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '<p class="muted">Nothing</p>')
+  $('changesSection').hidden = Boolean(ctx.live)
   $('changes').innerHTML = `
     <div><h3>New</h3>${list(added.map((id) => titles.get(id) ?? id))}</div>
     <div><h3>Fixed</h3>${list(resolved.map((r) => r.title))}</div>
@@ -55,6 +58,46 @@ function renderSummary() {
     ? `<svg viewBox="-3 -3 306 54" preserveAspectRatio="none" role="img" aria-label="Open items went from ${first.open} on ${first.date} to ${ctx.summary.openEvents} now"><polyline points="${points}" /></svg>
        <p class="muted">${first.open} on ${first.date}, ${ctx.summary.openEvents} now</p>`
     : '<p class="muted">The trend starts after the second daily run.</p>'
+}
+
+function renderShared() {
+  const groups = sharedCauses(ctx.events)
+  $('sharedSection').hidden = !groups.length
+  $('shared').innerHTML = groups.map((g) => `
+    <li class="event shared">
+      <span class="count" aria-hidden="true">${g.events.length}</span>
+      <div class="event__body">
+        <h3>${esc(g.label)}</h3>
+        <p>${g.events.map((e) => esc(e.repo)).join(', ')}</p>
+        <p class="muted">${esc(g.fix.replaceAll('`', ''))}</p>
+      </div>
+      <div class="event__actions"><button type="button" class="button" data-brief-cause="${esc(g.id)}">Copy fix brief</button></div>
+    </li>`).join('')
+}
+
+const failureHtml = (f) => `
+  <div class="why">
+    <p><strong>${esc(f.workflow)}</strong>${f.step ? ` stopped at "${esc(f.step)}"` : ''}. ${f.cause === 'unknown' ? 'Cause not recognised.' : `Likely cause: ${esc(causeById(f.cause).label.toLowerCase())}.`}</p>
+    ${f.error ? `<code>${esc(f.error)}</code>` : ''}
+    <p class="muted">${esc(breakLabel(f))}</p>
+  </div>`
+
+let toastTimer
+function toast(message) {
+  $('toast').textContent = message
+  $('toast').hidden = false
+  clearTimeout(toastTimer)
+  toastTimer = setTimeout(() => { $('toast').hidden = true }, 4000)
+}
+
+async function copyBrief(events, cause) {
+  const text = fixBrief(events, { owner: ctx.owner, cause })
+  try {
+    await navigator.clipboard.writeText(text)
+    toast('Fix brief copied. Paste it into your coding agent or an issue.')
+  } catch {
+    toast('The browser blocked copying. Allow clipboard access and try again.')
+  }
 }
 
 function renderEvents() {
@@ -69,11 +112,12 @@ function renderEvents() {
         <span class="sev sev-${esc(e.severity)}">${esc(e.severity)}</span>
         <div class="event__body">
           <h3>${esc(e.title)}</h3>
-          <p>${esc(e.detail)}</p>
-          <p class="muted">First seen: ${e.firstSeen ? ageLabel(e.firstSeen).replace(/days?$/, '$& ago') : 'unknown'}${e.unconfirmed ? '. Could not be rechecked today' : ''}</p>
+          ${e.failures?.some((f) => f.cause) ? e.failures.map(failureHtml).join('') : `<p>${esc(e.detail)}</p>`}
+          <p class="muted"${ctx.live ? ' hidden' : ''}>First seen: ${e.firstSeen ? ageLabel(e.firstSeen).replace(/days?$/, '$& ago') : 'unknown'}${e.unconfirmed ? '. Could not be rechecked today' : ''}</p>
         </div>
         <div class="event__actions">
           ${link(e.link, 'Open', 'button')}
+          <button type="button" class="button quiet" data-brief>Copy fix brief</button>
           ${link(e.issueUrl, 'Draft issue', 'button quiet')}
           <button type="button" class="button quiet" data-snooze>${state.showSnoozed ? 'Wake' : 'Snooze a week'}</button>
         </div>
@@ -99,9 +143,14 @@ function bind() {
   $('query').addEventListener('input', (e) => { state.query = e.target.value; renderEvents() })
   $('repoQuery').addEventListener('input', (e) => { state.repoQuery = e.target.value; renderRepos() })
   $('snoozedToggle').addEventListener('click', () => { state.showSnoozed = !state.showSnoozed; renderEvents() })
+  $('shared').addEventListener('click', (e) => {
+    const cause = e.target.closest('[data-brief-cause]')?.dataset.briefCause
+    if (cause) copyBrief(sharedCauses(ctx.events).find((g) => g.id === cause).events, cause)
+  })
   $('events').addEventListener('click', (e) => {
+    const id = e.target.closest('.event')?.dataset.id
+    if (e.target.closest('[data-brief]')) return copyBrief(ctx.events.filter((x) => x.id === id))
     if (!e.target.closest('[data-snooze]')) return
-    const { id } = e.target.closest('.event').dataset
     if (state.snoozed[id]) delete state.snoozed[id]
     else state.snoozed[id] = Date.now() + SNOOZE_DAYS * 86_400_000
     saveSnoozed()
@@ -110,25 +159,59 @@ function bind() {
   })
 }
 
-async function load() {
-  try {
-    const res = await fetch('data/portfolio-context.json', { cache: 'no-cache' })
-    if (!res.ok) throw new Error(`the data file answered ${res.status}`)
-    ctx = await res.json()
-    if (ctx.version !== 2) throw new Error('the data file is from an older version; run npm run ingest')
-  } catch (err) {
-    $('meta').textContent = `Could not load the brief: ${err.message}.`
-    $('meta').className = 'warning'
-    return
-  }
+const fail = (message) => {
+  $('meta').textContent = message
+  $('meta').className = 'warning'
+}
+
+async function loadDaily() {
+  const res = await fetch('data/portfolio-context.json', { cache: 'no-cache' })
+  if (!res.ok) throw new Error(`Could not load the brief: the data file answered ${res.status}.`)
+  const data = await res.json()
+  if (data.version !== 2) throw new Error('Could not load the brief: the data file is from an older version; run npm run ingest.')
+  return data
+}
+
+function describe() {
   const when = new Date(ctx.generatedAt).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })
-  const stale = isStale(ctx.generatedAt)
-  $('meta').textContent = stale
-    ? `Last checked ${when}. The daily check has missed a run, so this may be out of date.`
-    : `Checked ${when}`
-  $('meta').className = stale ? 'warning' : 'muted'
+  if (ctx.live) {
+    const part = ctx.totalRepos > ctx.repos.length ? ` the ${ctx.repos.length} most recently changed of ${ctx.totalRepos} public repos` : ` ${ctx.repos.length} public repos`
+    const unread = ctx.sources.ciUnavailable
+      ? ` GitHub's hourly limit cut this short: checks for ${ctx.sources.ciUnavailable} could not be read.`
+      : ''
+    return [`Checked${part} of ${ctx.owner}, ${when}.${unread}`, unread]
+  }
+  return isStale(ctx.generatedAt)
+    ? [`Last checked ${when}. The daily check has missed a run, so this may be out of date.`, true]
+    : [`Checked ${when}`, false]
+}
+
+async function load() {
+  const asked = new URLSearchParams(location.search).get('owner')
+  const owner = asked === null ? null : parseOwner(asked)
+  $('homeLink').hidden = asked === null
+  $('account').value = asked ?? ''
+  $('accountForm').addEventListener('submit', (e) => {
+    const name = parseOwner($('account').value)
+    if (name) return void ($('account').value = name)
+    e.preventDefault()
+    fail('That is not a GitHub account name.')
+  })
+  if (asked !== null && !owner) return fail('That is not a GitHub account name.')
+  try {
+    ctx = owner
+      ? await checkAccount(owner, (done, total) => { $('meta').textContent = `Checking ${owner}: ${done} of ${total} repos…` })
+      : await loadDaily()
+  } catch (err) {
+    return fail(err.message)
+  }
+  const [text, warn] = describe()
+  $('meta').textContent = text
+  $('meta').className = warn ? 'warning' : 'muted'
+  if (ctx.live) document.title = `${ctx.owner} · Portfolio Ops`
   bind()
   renderSummary()
+  renderShared()
   renderEvents()
   renderRepos()
   $('content').hidden = false

@@ -7,7 +7,7 @@ on:
   # Refresh at once when the way data is collected changes.
   push:
     branches: [main]
-    paths: ['lib/**', 'scripts/**']
+    paths: ['lib/**', 'public/lib/**', 'scripts/**']
 
 concurrency:
   group: ingest-${{ github.ref }}

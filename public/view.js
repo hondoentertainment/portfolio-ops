@@ -33,6 +33,21 @@ export function visibleRepos(repos, query = '') {
   return q ? repos.filter((r) => `${r.name} ${r.description} ${r.language ?? ''}`.toLowerCase().includes(q)) : repos
 }
 
+/** GitHub's own rule for account names. Anything else is never sent. */
+export const parseOwner = (value) => {
+  const name = String(value ?? '').trim().replace(/^(https?:\/\/)?(www\.)?github\.com\//i, '').replace(/^@|\/.*$/g, '')
+  return /^[a-z\d](?:[a-z\d]|-(?=[a-z\d])){0,38}$/i.test(name) ? name : null
+}
+
+/** When a failure began, as precisely as the runs we read allow. */
+export function breakLabel(f, now = Date.now()) {
+  if (!f.first) return ''
+  const age = ageLabel(f.first.at, now).replace(/days?$/, '$& ago')
+  const commit = f.first.title ? ` with "${f.first.title}"` : ''
+  const runs = f.failedRuns > 1 ? `, ${f.failedRuns} runs in a row` : ''
+  return `${f.complete ? 'Broke' : 'Failing since at least'} ${age}${commit}${runs}`
+}
+
 /** Points for an SVG polyline, or null when there is no line to draw yet. */
 export function trendPoints(history, width, height) {
   if (history.length < 2) return null

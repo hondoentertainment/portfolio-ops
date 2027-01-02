@@ -1,6 +1,6 @@
 # Portfolio Ops
 
-A daily health check of every public repo and live site in one GitHub account, with a ranked list of what to fix.
+A daily health check of every public repo and live site in one GitHub account. It ranks what to fix, explains why each check fails, and shows where one fix would clear several repos.
 
 **Live:** [portfolio-ops-seven.vercel.app](https://portfolio-ops-seven.vercel.app)
 
@@ -15,6 +15,22 @@ A daily health check of every public repo and live site in one GitHub account, w
 | Activity | nothing was pushed for 180 days | Low |
 
 Each run is compared with the one before it, so the dashboard shows what is new, what got fixed, and how long each item has been open. A check that could not run keeps its old item, marked as not rechecked, and is never counted as a fix.
+
+## Why it failed
+
+For every failing check it reads the failing step, its error messages and, in the daily run, the end of the log. From those it works out:
+
+- the **likely cause**, one of 17 known kinds such as a stale lockfile, a blocked audit or a missing secret
+- **when it broke**: the first failure after the last success, with the commit
+- **who else has it**: repos with the same cause are grouped, so the fix only has to be worked out once
+
+**Copy fix brief** turns one item or a whole group into a task you can paste into a coding agent or an issue. The cause is a guess from the log, and the brief says so. The patterns are in `public/lib/diagnose.js`.
+
+## Check any account
+
+Type a GitHub name on the dashboard, or open `/?owner=NAME`. The check runs in your browser without a sign-in, covers the 25 most recently changed public repos, and is kept only in that tab. GitHub allows 60 such lookups an hour. A browser can see that a site answers but not whether it answered with an error.
+
+## Everyday use
 
 On the dashboard you can filter and search, open the source of an item, draft a GitHub issue for it, or snooze it for a week. Snoozes are saved in your browser only.
 
@@ -44,6 +60,6 @@ To turn on the optional ones for the daily run, add them as repository secrets.
 
 ## Privacy
 
-The data file is public. Private repos are left out, and LifeOS adds a count but never the text of an item.
+The data file is public. Private repos are left out, error lines have email addresses, link queries and long keys removed, and LifeOS adds a count but never the text of an item.
 
 See [SYSTEM-ARCHITECTURE.md](SYSTEM-ARCHITECTURE.md) for how the pieces fit.

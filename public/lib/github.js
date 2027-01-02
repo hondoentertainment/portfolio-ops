@@ -1,13 +1,16 @@
 /** Thin GitHub REST client. `fetchImpl` is injectable so tests never touch the network. */
 const API = 'https://api.github.com'
 
-export function createGitHub({ owner, token, fetchImpl = fetch }) {
-  async function get(path) {
+/** Browsers set their own user agent, and sending one would trigger a refused preflight. */
+const inBrowser = typeof window !== 'undefined'
+
+export function createGitHub({ owner, token, fetchImpl = (...args) => fetch(...args) }) {
+  async function request(path) {
     const res = await fetchImpl(`${API}${path}`, {
       headers: {
         Accept: 'application/vnd.github+json',
         'X-GitHub-Api-Version': '2022-11-28',
-        'User-Agent': 'portfolio-ops',
+        ...(inBrowser ? {} : { 'User-Agent': 'portfolio-ops' }),
         ...(token ? { Authorization: `Bearer ${token}` } : {}),
       },
       signal: AbortSignal.timeout(20_000),
@@ -15,10 +18,15 @@ export function createGitHub({ owner, token, fetchImpl = fetch }) {
     if (!res.ok) {
       const err = new Error(`GitHub ${res.status} for ${path}`)
       err.status = res.status
+      if (res.headers.get('x-ratelimit-remaining') === '0') {
+        err.rateLimited = true
+        err.resetsAt = Number(res.headers.get('x-ratelimit-reset')) * 1000 || null
+      }
       throw err
     }
-    return res.json()
+    return res
   }
+  const get = async (path) => (await request(path)).json()
 
   return {
     /** Public repos only: the output of this project is a public file. */
@@ -37,6 +45,21 @@ export function createGitHub({ owner, token, fetchImpl = fetch }) {
         `/repos/${owner}/${repo}/actions/runs?branch=${encodeURIComponent(branch)}&per_page=50`,
       )
       return data.workflow_runs ?? []
+    },
+
+    async listJobs(repo, runId) {
+      return (await get(`/repos/${owner}/${repo}/actions/runs/${runId}/jobs?per_page=100`)).jobs ?? []
+    },
+
+    /** Error messages that the run attached to a job. Readable without signing in. */
+    async listAnnotations(repo, jobId) {
+      return get(`/repos/${owner}/${repo}/check-runs/${jobId}/annotations?per_page=20`)
+    },
+
+    /** The last part of a job's log. GitHub asks for a token even on public repos. */
+    async jobLog(repo, jobId) {
+      const text = await (await request(`/repos/${owner}/${repo}/actions/jobs/${jobId}/logs`)).text()
+      return text.slice(-60_000)
     },
 
     async listOpenPulls() {

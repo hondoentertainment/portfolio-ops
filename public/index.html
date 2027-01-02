@@ -14,18 +14,32 @@
       <header>
         <h1>Portfolio Ops</h1>
         <p id="meta" class="muted" role="status">Loading the latest check…</p>
+        <form id="accountForm" class="account">
+          <label for="account">Check any GitHub account</label>
+          <input id="account" name="owner" placeholder="username or organization" autocomplete="off" autocapitalize="none" spellcheck="false" required maxlength="39" />
+          <button class="button">Check</button>
+          <a id="homeLink" href="./" hidden>Back to the daily check</a>
+        </form>
       </header>
       <noscript><p class="warning">This dashboard needs JavaScript.</p></noscript>
 
       <main id="content" hidden>
         <dl class="stats" id="stats"></dl>
 
-        <section aria-labelledby="changesHeading">
+        <section aria-labelledby="changesHeading" id="changesSection">
           <div class="section-head"><h2 id="changesHeading">Since the last check</h2></div>
           <div class="brief">
             <div class="panel" id="changes"></div>
             <div class="panel"><h3>Open items over time</h3><div id="trend"></div></div>
           </div>
+        </section>
+
+        <section aria-labelledby="sharedHeading" id="sharedSection" hidden>
+          <div class="section-head">
+            <h2 id="sharedHeading">Same cause, several repos</h2>
+            <span class="muted">Work out the fix once, then repeat it</span>
+          </div>
+          <ul id="shared"></ul>
         </section>
 
         <section aria-labelledby="eventsHeading">
@@ -59,6 +73,8 @@
           </table>
         </section>
       </main>
+
+      <div id="toast" class="toast" role="status" hidden></div>
 
       <footer>
         <a href="https://central-command-self.vercel.app">Central Command</a>

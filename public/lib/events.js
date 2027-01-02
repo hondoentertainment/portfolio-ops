@@ -13,7 +13,7 @@ const issueUrl = (owner, repo, title, body) =>
 
 export function buildEvents({ owner, repos, pulls, now }) {
   const events = []
-  const add = (kind, repo, severity, domain, title, detail, link) =>
+  const add = (kind, repo, severity, domain, title, detail, link, extra) =>
     events.push({
       id: `${kind}:${repo}`,
       domain,
@@ -23,6 +23,7 @@ export function buildEvents({ owner, repos, pulls, now }) {
       repo,
       link,
       issueUrl: issueUrl(owner, repo, title, `${detail}\n\n${link}`),
+      ...extra,
     })
 
   for (const r of repos) {
@@ -36,7 +37,7 @@ export function buildEvents({ owner, repos, pulls, now }) {
     if (r.ci.state === 'failing') {
       const names = r.ci.failing.map((f) => f.workflow).join(', ')
       add('ci', r.name, 'high', 'ci-health', `${r.name}: checks are failing`,
-        `Failing on ${r.defaultBranch}: ${names}.`, r.ci.failing[0].url)
+        `Failing on ${r.defaultBranch}: ${names}.`, r.ci.failing[0].url, { failures: r.ci.failing })
     }
     const quiet = daysBetween(r.pushedAt, now)
     if (quiet >= QUIET_DAYS) {

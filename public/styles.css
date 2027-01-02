@@ -76,3 +76,12 @@ footer { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: 1.25rem; font-
   td::before { content: attr(data-label) ": "; color: var(--muted); }
   td.empty::before { content: none; }
 }
+
+.account { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1rem; font-size: .9rem; }
+.account input { width: 15rem; max-width: 100%; }
+.shared { grid-template-columns: 2.5rem 1fr auto; }
+.count { font-size: 1.6rem; font-weight: 650; color: var(--high); text-align: center; font-variant-numeric: tabular-nums; }
+.why { margin: .2rem 0 .4rem; }
+.why code { display: block; margin: .3rem 0; padding: .4rem .6rem; border-left: 3px solid var(--high); background: var(--bg); font-size: .8125rem; overflow-wrap: anywhere; }
+.toast { position: fixed; left: 50%; bottom: 1.25rem; transform: translateX(-50%); max-width: calc(100vw - 2rem); padding: .7rem 1rem; border-radius: 8px; background: var(--text); color: var(--bg); font-size: .9rem; }
+@media (max-width: 720px) { .shared { grid-template-columns: 1fr; } .count { text-align: left; } }
