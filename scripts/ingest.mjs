@@ -3,8 +3,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { createGitHub } from '../lib/github.mjs'
-import { buildContext } from '../lib/ingest.mjs'
+import { createGitHub } from '../public/lib/github.js'
+import { buildContext } from '../public/lib/ingest.js'
 import { loadLifeSignals } from '../lib/lifeos.mjs'
 import { formatBrief, sendBrief } from '../lib/notify.mjs'
 
@@ -20,11 +20,15 @@ const context = await buildContext({
   github: createGitHub({ owner, token: env.GITHUB_TOKEN }),
   life: await loadLifeSignals({ url: env.LIFEOS_API_URL, token: env.LIFEOS_API_TOKEN }),
   previous,
+  readLogs: Boolean(env.GITHUB_TOKEN),
   now: new Date().toISOString(),
 })
 
 console.log(JSON.stringify(context.summary, null, 2))
-for (const e of context.events) console.log(`${e.severity.padEnd(8)} ${e.title}`)
+for (const e of context.events) {
+  console.log(`${e.severity.padEnd(8)} ${e.title}`)
+  for (const f of e.failures ?? []) console.log(`         ${f.workflow}: ${f.cause}, step "${f.step}", ${f.error ?? 'no error text'}`)
+}
 
 if (!dryRun) {
   mkdirSync(dirname(outPath), { recursive: true })

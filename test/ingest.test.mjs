@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { createGitHub, mapLimit } from '../lib/github.mjs'
-import { checkSite, normalizeUrl, summarizeRuns } from '../lib/checks.mjs'
-import { appendHistory, buildEvents, HISTORY_DAYS, trackEvents } from '../lib/events.mjs'
-import { buildContext } from '../lib/ingest.mjs'
+import { createGitHub, mapLimit } from '../public/lib/github.js'
+import { checkSite, normalizeUrl, summarizeRuns } from '../public/lib/checks.js'
+import { appendHistory, buildEvents, HISTORY_DAYS, trackEvents } from '../public/lib/events.js'
+import { buildContext } from '../public/lib/ingest.js'
 import { loadLifeSignals } from '../lib/lifeos.mjs'
 import { formatBrief, sendBrief } from '../lib/notify.mjs'
 
@@ -134,6 +134,7 @@ test('buildContext joins every source and survives partial failures', async () =
       if (name === 'lib') throw new Error('GitHub 500')
       return [run(1, 'failure', '2026-12-27T00:00:00Z')]
     },
+    listJobs: async () => [], listAnnotations: async () => [],
     listOpenPulls: async () => { throw new Error('GitHub 422') },
   }
   const previous = { version: 2, history: [], events: [

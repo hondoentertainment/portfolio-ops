@@ -17,7 +17,7 @@ export function summarizeRuns(runs) {
   if (!all.length) return { state: 'none', failing: [], lastRunAt: null }
   const failing = all
     .filter((r) => FAILED.has(r.conclusion))
-    .map((r) => ({ workflow: r.name, url: r.html_url, at: r.created_at }))
+    .map((r) => ({ workflow: r.name, url: r.html_url, at: r.created_at, runId: r.id, workflowId: r.workflow_id }))
   return {
     state: failing.length ? 'failing' : 'passing',
     failing,
